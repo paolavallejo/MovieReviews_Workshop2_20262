@@ -28,7 +28,7 @@ class Command(BaseCommand):
                     obj, created = Movie.objects.update_or_create(
                         title=movie['title'],
                         defaults={
-                            'image': 'movie/images/default.jpg',
+                            'image': 'movie/images/default.JPG',
                             'genre': movie['genre'],
                             'year': movie['year'],
                             'description': movie['plot'],
